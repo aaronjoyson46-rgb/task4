@@ -1,0 +1,2 @@
+Week 4 - Data Visualization & Your First Complete Project (Academic Performance)
+Topics covered: Why data visualization matters Matplotlib basics: figure, axes, plot, bar, pie Creating bar charts, line charts and pie charts - Saving plots to files- Interpreting visual results and writing short insights	This package contains a sample dataset of 50 students and a complete project that produces: Bar chart: Average marks by subject Line chart: Student performance trend Pie chart: Grade distribution A short textual report saved as 'visual_report.txt'

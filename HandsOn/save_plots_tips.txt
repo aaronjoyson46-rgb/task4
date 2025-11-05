@@ -1,0 +1,1 @@
+Use plt.tight_layout() before saving. Always label axes and add titles. Save figures as PNG for submission.

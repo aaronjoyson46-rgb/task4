@@ -1,0 +1,1 @@
+Week 4 - Data Visualization Package\n\nFiles included:\n- Week4_Theory.txt\n- HandsOn/ (practice scripts)\n- Project/student_visualization_project.py (main project)\n- Dataset/student_performance.csv (50 student records)\n\nRun the project with: python Project/student_visualization_project.py\n
